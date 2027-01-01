@@ -814,6 +814,97 @@
               ><span>Cloudflare Workers</span>
             </div>
           </article>
+
+          <!-- ---------- CobogOS ---------- -->
+          <article class="card card--featured reveal">
+            <div class="card__head">
+              <h3>
+                <a href="https://cobogos.org" target="_blank" rel="noopener"
+                  >CobogOS</a
+                >
+              </h3>
+              <span class="card__dev"
+                ><i class="fa-regular fa-circle"></i>
+                <span data-en="In development" data-pt="Em desenvolvimento"
+                  >In development</span
+                ></span
+              >
+            </div>
+            <p class="card__publisher">
+              <span data-en="Published by" data-pt="Publicado pela"
+                >Published by</span
+              >
+              <a href="https://goworks.me" target="_blank" rel="noopener"
+                >GoWorks</a
+              >
+            </p>
+            <p
+              data-en="An open Android distribution, built on LineageOS, in which the whole system follows one design language: Brise, a modernized descendant of Windows Phone, with live tiles for every app. Not a launcher: the lock screen, notifications and Settings belong to it too. <a href='https://github.com/cobogos/cobogos' target='_blank' rel='noopener'>Open source</a>, under Apache 2.0."
+              data-pt="Uma distribuição Android aberta, construída sobre o LineageOS, em que o sistema inteiro segue uma única linguagem visual: o Brise, um descendente modernizado do Windows Phone, com tiles vivos para todo app. Não é um launcher: tela de bloqueio, notificações e Configurações também fazem parte. <a href='https://github.com/cobogos/cobogos' target='_blank' rel='noopener'>Código aberto</a>, sob Apache 2.0."
+            >
+              An open Android distribution, built on LineageOS, in which the
+              whole system follows one design language: Brise, a modernized
+              descendant of Windows Phone, with live tiles for every app.
+              <a
+                href="https://github.com/cobogos/cobogos"
+                target="_blank"
+                rel="noopener"
+                >Open source</a
+              >, under Apache 2.0.
+            </p>
+            <div class="card__tags">
+              <span>Android</span><span>LineageOS</span><span>Kotlin</span
+              ><span>Compose</span><span>Design tokens</span>
+            </div>
+            <button
+              class="card__toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="case-cobogos"
+            >
+              <span data-en="The engineering" data-pt="A engenharia"
+                >The engineering</span
+              >
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="card__case" id="case-cobogos">
+              <div class="card__case-inner">
+                <img
+                  src="assets/projects/cobogos.jpg"
+                  alt="Three screens of the CobogOS prototype: the lock screen, the grid of live tiles and the app list"
+                  loading="lazy"
+                  width="900"
+                  height="640"
+                />
+                <h4 data-en="The problem" data-pt="O problema">The problem</h4>
+                <p
+                  data-en="A launcher changes the home screen, and the illusion ends at the first notification. To make the whole system look like one, the same design has to hold in new Compose screens, in forks of Android's own code and in apps themed through XML. And live tiles were only ever as good as the apps that supported them."
+                  data-pt="Um launcher muda a tela inicial, e a ilusão acaba na primeira notificação. Para o sistema inteiro parecer um só, o mesmo desenho precisa valer em telas novas em Compose, em forks do código do próprio Android e em apps tematizados por XML. E tiles vivos sempre dependeram de os apps darem suporte a eles."
+                >
+                  A launcher changes the home screen, and the illusion ends at
+                  the first notification.
+                </p>
+                <h4 data-en="The decision" data-pt="A decisão">The decision</h4>
+                <p
+                  data-en="Every color, corner and type size lives in one token source, and a generator writes the Compose theme and the Android resources from it. The system draws every tile: an app sends data, never a drawing, through a public API. For apps that don't use it, the system builds the tile from what Android already exposes: notifications, what is playing and live progress."
+                  data-pt="Toda cor, canto e tamanho de letra mora numa única fonte de tokens, e um gerador escreve a partir dela o tema do Compose e os recursos do Android. O sistema desenha todos os tiles: o app manda dados, nunca desenho, por uma API pública. Para os apps que não a usam, o sistema monta o tile com o que o Android já expõe: notificações, o que está tocando e progresso ao vivo."
+                >
+                  Every value lives in one token source, and the system draws
+                  every tile from data.
+                </p>
+                <h4 data-en="The consequence" data-pt="A consequência">
+                  The consequence
+                </h4>
+                <p
+                  data-en="The home screen and the clock are written and run as ordinary apps, and the tile API is ready for any app to use. A value typed by hand instead of coming from a token fails CI. The system image is being put together for the emulator, so there is no version to install yet. The goal is 1.0 “Olinda”, and <a href='https://cobogos.org/prototype/' target='_blank' rel='noopener'>a prototype</a> already shows the system in the browser."
+                  data-pt="A tela inicial e o relógio estão escritos e rodam como apps comuns, e a API de tiles está pronta para qualquer app usar. Um valor escrito à mão, fora dos tokens, quebra a CI. A imagem do sistema está sendo montada para o emulador, então ainda não há versão para instalar. O destino é a 1.0 “Olinda”, e <a href='https://cobogos.org/prototype/' target='_blank' rel='noopener'>um protótipo</a> já mostra o sistema no navegador."
+                >
+                  The home screen and the clock are written; there is no version
+                  to install yet.
+                </p>
+              </div>
+            </div>
+          </article>
         </div>
 
         <h3
@@ -927,7 +1018,7 @@
                 ><span data-en="apps" data-pt="apps">apps</span>
               </li>
               <li>
-                <span class="num">4</span
+                <span class="num">5</span
                 ><span
                   data-en="open source projects"
                   data-pt="projetos open source"
@@ -939,16 +1030,17 @@
           <div class="about__body">
             <p
               class="reveal"
-              data-en="<a href='https://goworks.me' target='_blank' rel='noopener'><strong>GoWorks</strong></a> is my independent software label and a community of developers. It publishes apps like <strong>Go Lister, Go Lifter and Tabli</strong>, and open source tools like <strong>lifter, Lighter, terminal-assistant and Copyveil</strong>."
-              data-pt="A <a href='https://goworks.me' target='_blank' rel='noopener'><strong>GoWorks</strong></a> é meu selo independente de software e uma comunidade de devs. Ela publica apps como <strong>Go Lister, Go Lifter e Tabli</strong>, e ferramentas open source como <strong>lifter, Lighter, terminal-assistant e Copyveil</strong>."
+              data-en="<a href='https://goworks.me' target='_blank' rel='noopener'><strong>GoWorks</strong></a> is my independent software label and a community of developers. It publishes apps like <strong>Go Lister, Go Lifter and Tabli</strong>, and open source projects like <strong>lifter, Lighter, terminal-assistant, Copyveil and CobogOS</strong>, an Android system with a design language of its own."
+              data-pt="A <a href='https://goworks.me' target='_blank' rel='noopener'><strong>GoWorks</strong></a> é meu selo independente de software e uma comunidade de devs. Ela publica apps como <strong>Go Lister, Go Lifter e Tabli</strong>, e projetos open source como <strong>lifter, Lighter, terminal-assistant, Copyveil e CobogOS</strong>, um sistema Android com linguagem visual própria."
             >
               <a href="https://goworks.me" target="_blank" rel="noopener"
                 ><strong>GoWorks</strong></a
               >
               is my independent software label and a community of developers.
               It publishes apps like <strong>Go Lister, Go Lifter and
-              Tabli</strong>, and open source tools like <strong>lifter,
-              Lighter, terminal-assistant and Copyveil</strong>.
+              Tabli</strong>, and open source projects like <strong>lifter,
+              Lighter, terminal-assistant, Copyveil and CobogOS</strong>, an
+              Android system with a design language of its own.
             </p>
             <p
               class="reveal"
